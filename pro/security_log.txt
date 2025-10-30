@@ -1,0 +1,16 @@
+[SECURITY LOG] User 66666 (Student) tried to write file 'world': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to write file 'world': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to read file 'world': ALLOWED
+[SECURITY LOG] User 0 (Guest) tried to read file 'world': ALLOWED
+[SECURITY LOG] User 66329 (Admin) tried to read file 'world': ALLOWED
+[SECURITY LOG] User 66329 (Admin) tried to delete file 'world': ALLOWED
+[SECURITY LOG] User 66329 (Admin) tried to write file 'hello.ttx': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to write file 'hello': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to write file 'hello': ALLOWED
+[SECURITY LOG] User 66329 (Admin) tried to write file 'new.txt': ALLOWED
+[SECURITY LOG] User 66329 (Admin) tried to write file 'new.txt': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to read file 'new.txt': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to write file 'new1': ALLOWED
+[SECURITY LOG] User 66666 (Student) tried to write file 'new1': ALLOWED
+[SECURITY LOG] User 66329 (Admin) tried to delete file 'new1': ALLOWED
+[SECURITY LOG] User 0 (Guest) tried to read file 'new.txt': ALLOWED
